@@ -37,16 +37,16 @@ TODO: Add:
 
 # Teardown
 
- 1. Gently encourage people to leave by closing time ;P
- 1. Clean up the communal space if we used it
- 1. Unpack the Refreshments Area
-   1. Unused stock can be put back in the hackspace
-   1. The cooler ice/water should be dumped outside
-   1. The money collected needs to be counted and stored securely until given to Eileen.
-  1. Turn off all the lights (upstairs and downstairs, including bathrooms)
-  1. Lock the hackspace
-  1. Set the building alarm and exit.
+ 1. ☐ Gently encourage people to leave by closing time ;P
+ 1. ☐ Clean up the communal space if we used it
+ 1. ☐ Unpack the Refreshments Area
+   1. ☐ Unused stock can be put back in the hackspace
+   1. ☐ The cooler ice/water should be dumped outside
+   1. ☐ The money collected needs to be counted and stored securely until given to Eileen.
+  1. ☐ Turn off all the lights (upstairs and downstairs, including bathrooms)
+  1. ☐ Lock the hackspace
+  1. ☐ Set the building alarm and exit.
 
 
 # Makespace Oxford Blog Blurb
-blurga blurb
+TODO: this
