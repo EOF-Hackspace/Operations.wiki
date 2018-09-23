@@ -29,7 +29,7 @@
    1. ☐ Put out the donations box
   1. ☐ Open the doors to the public
 
-## Information for visitions
+## Information for visitors
 
 TODO: Add:
   * Who we are/What we do
