@@ -26,10 +26,10 @@
 # Execution
  1. ☐ Open the hackspace and communal space (if needed) about 30 minutes before the start of the event.
  1. ☐ Set up the Refreshments Area
-   1. ☐ Put ice in cooler
-   1. ☐ Put drinks in ice
-   1. ☐ **Put out the list of suggested donations** (Iulian to add link to printable list)
-   1. ☐ Put out the donations box
+    1. ☐ Put ice in cooler
+    1. ☐ Put drinks in ice
+    1. ☐ **Put out the list of suggested donations** (Iulian to add link to printable list)
+    1. ☐ Put out the donations box
   1. ☐ Open the doors to the public
 
 ## Information for visitors
@@ -42,13 +42,14 @@ TODO: Add:
 
  1. ☐ Gently encourage people to leave by closing time ;P
  1. ☐ Clean up the communal space if we used it
- 1. ☐ Unpack the Refreshments Area
+ 1. ☐ Pack up and put away the Refreshments Area
    1. ☐ Unused stock can be put back in the hackspace
-   1. ☐ The cooler ice/water should be dumped outside
+   1. ☐ The cooler ice/water should be dumped in the kitchen sink upstairs
+      * (Please be tidy)
    1. ☐ The money collected needs to be counted and stored securely until given to Eileen.
   1. ☐ Turn off all the lights (upstairs and downstairs, including bathrooms)
   1. ☐ Lock the hackspace
-  1. ☐ Set the building alarm and exit.
+  1. ☐ Set the building alarm, exit, and lock the building door.
 
 
 # Makespace Oxford Blog Blurb
