@@ -1,8 +1,52 @@
 # Setup
+## Prep
+ 1. ☐ Select a date, start time, and end time.  Some reasonable defaults are:
+    * **Title:** EOF Open Social
+    * **Start:** 7pm
+    * **End:** 10pm
+ 1. ☐ Announce your intention to organise the event on the [EOF Forum](forum.eof.org.uk).
+    * These events tend to require at least two people to run them, so try to find a volunteer to help you out.
+
 ## Advertising
- * Ask MakeSpace Oxford to list the event in their calendar/blog
-   * This will require submitting a blurb (to be included below)
+ 1. ☐ Contact [@yves.conan](https://forum.eof.org.uk/u/yves.conan/) on the forum to update the [EOF Calendar](https://calendar.google.com/calendar?cid=b3RncnBvOGltbGdobWI5Z2k0dmZzZDlyMWNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+ 1. ☐ Contact [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) on the forum to:
+    1. List the event on the Makespace Oxford Calendar.
+    1. List the event on Meetup.com
+ 1. ☐ [Email Makespace Oxford](mailto:info@makespaceoxford.org) to list the event in their blog.
+    * Prepare a blurb for their blog (sample included below)
+ 1. ☐ List the event on Daily Info (optional)
+
+## Refreshments Area
+ 1. ☐ Look at the existing stock in the hackspace.  If the stock is low, please buy what you think you'll need (including ice) and **keep the receipt**.  Give the receipt to Eileen (treasurer) and you will be reimbursed for your expenses .
+ 1. ☐ Bring in a cooler or a plastic tub for the ice + refreshments.
 
 # Execution
+ 1. ☐ Open the hackspace and communal space (if needed) about 30 minutes before the start of the event.
+ 1. ☐ Set up the Refreshments Area
+   1. ☐ Put ice in cooler
+   1. ☐ Put drinks in ice
+   1. ☐ **Put out the list of suggested donations** (Iulian to add link to printable list)
+   1. ☐ Put out the donations box
+  1. ☐ Open the doors to the public
+
+## Information for visitions
+
+TODO: Add:
+  * Who we are/What we do
+  * How to join
 
 # Teardown
+
+ 1. Gently encourage people to leave by closing time ;P
+ 1. Clean up the communal space if we used it
+ 1. Unpack the Refreshments Area
+   1. Unused stock can be put back in the hackspace
+   1. The cooler ice/water should be dumped outside
+   1. The money collected needs to be counted and stored securely until given to Eileen.
+  1. Turn off all the lights (upstairs and downstairs, including bathrooms)
+  1. Lock the hackspace
+  1. Set the building alarm and exit.
+
+
+# Makespace Oxford Blog Blurb
+blurga blurb
