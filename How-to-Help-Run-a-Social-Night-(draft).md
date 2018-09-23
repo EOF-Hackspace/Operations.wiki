@@ -11,13 +11,16 @@
  1. ☐ Contact [@yves.conan](https://forum.eof.org.uk/u/yves.conan/) on the forum to update the [EOF Calendar](https://calendar.google.com/calendar?cid=b3RncnBvOGltbGdobWI5Z2k0dmZzZDlyMWNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
  1. ☐ Contact [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) on the forum to:
     1. List the event on the Makespace Oxford Calendar.
-    1. List the event on Meetup.com
+    1. List the event on Meetup.com (Ask [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) to add you as an organiser) 
+    1. List the event on facebook.com (Ask [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) to copy the text from Meetup.com and make an event)
+    1. Tweet about the event and include @eofcoop or ask to become a manager of the account.
+    1. Optional: Make a simple flyer with the event info.
  1. ☐ [Email Makespace Oxford](mailto:info@makespaceoxford.org) to list the event in their blog.
     * Prepare a blurb for their blog (sample included below)
  1. ☐ List the event on Daily Info (optional)
 
 ## Refreshments Area
- 1. ☐ Look at the existing stock in the hackspace.  If the stock is low, please buy what you think you'll need (including ice) and **keep the receipt**.  Give the receipt to Eileen (treasurer) and you will be reimbursed for your expenses .
+ 1. ☐ Look at the existing stock in the hackspace.  If the stock is low, please buy what you think you'll need (including ice) and **keep the receipt**.  Give the receipt to Eileen (treasurer) and you will be reimbursed for your expenses.
  1. ☐ Bring in a cooler or a plastic tub for the ice + refreshments.
 
 # Execution
