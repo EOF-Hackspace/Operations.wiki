@@ -13,8 +13,8 @@
     1. List the event on the Makespace Oxford Calendar.
     1. List the event on Meetup.com (Ask [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) to add you as an organiser) 
     1. List the event on facebook.com (Ask [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) to copy the text from Meetup.com and make an event)
-    1. Tweet about the event and include @eofcoop or ask to become a manager of the account.
-    1. Optional: Make a simple flyer with the event info.
+ 1. Tweet about the event and include @eofcoop or ask to become a manager of the account.
+ 1. Optional: Make a simple flyer with the event info.
  1. ☐ [Email Makespace Oxford](mailto:info@makespaceoxford.org) to list the event in their blog.
     * Prepare a blurb for their blog (sample included below)
  1. ☐ List the event on Daily Info (optional)
