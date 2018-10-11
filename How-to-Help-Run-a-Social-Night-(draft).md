@@ -2,8 +2,8 @@
 ## Prep
  1. ☐ Select a date, start time, and end time.  Some reasonable defaults are:
     * **Title:** EOF Open Social
-    * **Start:** 7pm
-    * **End:** 10pm
+    * **Start:** 7:30pm
+    * **End:** 10:30pm
  1. ☐ Announce your intention to organise the event on the [EOF Forum](forum.eof.org.uk).
     * These events tend to require at least two people to run them, so try to find a volunteer to help you out.
 
