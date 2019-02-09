@@ -1,3 +1,5 @@
+```Note:  More detailed instructions coming soon-ish.```
+
 Hi everyone,
 
 We now have a computer at the space that people can use to add their donations/loans to the inventory.
