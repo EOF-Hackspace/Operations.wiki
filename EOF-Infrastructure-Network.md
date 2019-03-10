@@ -8,22 +8,22 @@ I have set up an internal network for EOF Infrastructure devices.  Due to hardwa
 |   Gateway: 192.168.178.1  |
 |                           |
 +-------------+-------------+
-              |
+              | Wireless connection
 +-------------v-------------+
 |                           |
 |        EOF Bridge         |
-|     TP-Link TL-MR3020     |
+|     TP-Link TL-MR3020     |  Bridges "Makespace Oxford Public" Wi-Fi network to own Wired network.
 |                           |
 |   Gateway: 192.168.2.254  |
 |                           |
 +-------------+-------------+
-              |
+              | Wired connection
 +-------------v-------------+
-|                           |
-| EOF Infrastructure (5GHz) |  <== Connect your wireless infrastructure devices to this AP (ask me for passphrase).
-|  TP-Link AC750 Archer C2  |
-|                           |  <== Also has Ethernet ports for wired infrastructure devices.
-|   Gateway: 192.168.3.254  |
+|                           |  
+| EOF Infrastructure (5GHz) |  This is the infrastructure network.  Connect your infrastructure devices to this.
+|  TP-Link AC750 Archer C2  |  
+|                           |  Exposes a 5GHz Wi-Fi network (ask me for passphrase).
+|   Gateway: 192.168.3.254  |  Also has a few wired Ethernet ports.
 |                           |
 +---------------------------+
 ```
