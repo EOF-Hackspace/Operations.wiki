@@ -22,7 +22,7 @@ I have set up an internal network for EOF Infrastructure devices.  Due to hardwa
 |                           |  
 | EOF Infrastructure (5GHz) |  This is the infrastructure network.  Connect your infrastructure devices to this.
 |  TP-Link AC750 Archer C2  |  
-|                           |  Exposes a 5GHz Wi-Fi network (ask me for passphrase).
+|                           |  Exposes a 5GHz Wi-Fi network (ask Yves for passphrase).
 |   Gateway: 192.168.3.254  |  Also has a few wired Ethernet ports.
 |                           |
 +---------------------------+
