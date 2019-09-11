@@ -1,4 +1,4 @@
-EOF Hackspace is allowed to make use of "common" areas in the Makespace building.  However, we need to do this responsibly.
+EOF Hackspace is allowed to make **limited** use of "common" areas in the Makespace building.  However, we need to do this responsibly.
 
 The "common" areas are:
 
@@ -16,4 +16,7 @@ If you'd like to make ad-hoc use of one of these spaces, first check that nobody
 * Be considerate of people around you.  This means keeping noise levels low
 * Tidy up after yourself.  Do not leave any garbage or other items behind when you're done.
 * Do **not** store items in "common" spaces without explicit permission to do so.
-  * If you'd like permission ask **EOF** management.  They will see if something can be arranged.
+  * If you'd like permission:
+    * **DO NOT** ask Makespace management directly.
+    * Ask **EOF management**.  
+      * Remember, EOF only has limited access to these spaces and they are already used for Social Nights and other events.
