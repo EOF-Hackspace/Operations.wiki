@@ -48,10 +48,10 @@ TODO: Add:
    1. ☐ Unused stock can be put back in the hackspace
    1. ☐ The cooler ice/water should be dumped in the kitchen sink upstairs
       * (Please be tidy)
-   1. ☐ The money collected needs to be counted and stored securely until given to Eileen.
+   1. ☐ The money collected needs to be counted and stored securely until given to Iulian or Yves.
   1. ☐ Turn off all the lights (upstairs and downstairs, including bathrooms)
   1. ☐ Lock the hackspace
-  1. ☐ Set the building alarm, exit, and lock the building door.
+  1. ☐ Go through the [usual lock-up procedure](https://github.com/EOF-Hackspace/Operations/wiki/KeyHolders:-How-to-lock-up-the-building).
 
 
 # Makespace Oxford Blog Blurb
