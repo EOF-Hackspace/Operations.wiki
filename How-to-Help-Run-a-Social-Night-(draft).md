@@ -8,7 +8,7 @@
     * These events tend to require at least two people to run them, so try to find a volunteer to help you out.
 
 ## Advertising
- 1. ☐ Contact [@yves.conan](https://forum.eof.org.uk/u/yves.conan/) or [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) on the forum to:
+ 1. ☐ Contact [@yves.conan](https://forum.eof.org.uk/u/yves.conan/) on the forum to:
     1. ☐ Update the [EOF Calendar](https://calendar.google.com/calendar?cid=b3RncnBvOGltbGdobWI5Z2k0dmZzZDlyMWNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
     1. ☐ Book the Gallery space.
  1. ☐ Contact [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) on the forum to:
