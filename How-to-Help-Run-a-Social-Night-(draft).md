@@ -1,16 +1,17 @@
 # Setup
 ## Prep
  1. ☐ Select a date, start time, and end time.  Some reasonable defaults are:
-    * **Title:** EOF Open Social
-    * **Start:** 7:00pm
-    * **End:** 10:00pm
+    * **Title:** EOF Open Night / Social Night
+    * **Start:** 7:30pm
+    * **End:** 10:30pm
  1. ☐ Announce your intention to organise the event on the [EOF Forum](forum.eof.org.uk).
     * These events tend to require at least two people to run them, so try to find a volunteer to help you out.
 
 ## Advertising
- 1. ☐ Contact [@yves.conan](https://forum.eof.org.uk/u/yves.conan/) on the forum to update the [EOF Calendar](https://calendar.google.com/calendar?cid=b3RncnBvOGltbGdobWI5Z2k0dmZzZDlyMWNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+ 1. ☐ Contact [@yves.conan](https://forum.eof.org.uk/u/yves.conan/) or [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) on the forum to:
+    1. ☐ Update the [EOF Calendar](https://calendar.google.com/calendar?cid=b3RncnBvOGltbGdobWI5Z2k0dmZzZDlyMWNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+    1. ☐ Book the Gallery space.
  1. ☐ Contact [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) on the forum to:
-    1. List the event on the Makespace Oxford Calendar.
     1. List the event on Meetup.com (Ask [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) to add you as an organiser) 
     1. List the event on facebook.com (Ask [@iulian.arcus](https://forum.eof.org.uk/u/iulian.arcus) to copy the text from Meetup.com and make an event)
     1. Send an email to our newsletter list.
@@ -20,14 +21,14 @@
  1. ☐ Optional: Make a simple flyer with the event info.
  1. ☐ Optional: List the event on Daily Info
 
-## Refreshments Area
- 1. ☐ Look at the existing stock in the hackspace.  If the stock is low, please buy what you think you'll need (including ice) and **keep the receipt**.  Give the receipt to Eileen (treasurer) and you will be reimbursed for your expenses.
- 1. ☐ Bring in a cooler or a plastic tub for the ice + refreshments.
+## Refreshments Area (very optional)
+ 1. ☐ Look at the existing stock in the hackspace.  If the stock is low, please buy what you think you'll need (including ice) and **keep the receipt**.  Give the receipt to Iulian or Yves and you will be reimbursed for your expenses.
+ 1. ☐ You can use the sink in the Gallery to hold the ice and drinks.
 
 # Execution
- 1. ☐ Open the hackspace and communal space (if needed) about 30 minutes before the start of the event.
- 1. ☐ Set up the Refreshments Area
-    1. ☐ Put ice in cooler
+ 1. ☐ Open the hackspace and Gallery space about 30 minutes before the start of the event.
+ 1. ☐ Set up the Refreshments Area (if you chose to)
+    1. ☐ Put ice in Gallery sink
     1. ☐ Put drinks in ice
     1. ☐ **Put out the list of suggested donations** (Iulian to add link to printable list)
     1. ☐ Put out the donations box
