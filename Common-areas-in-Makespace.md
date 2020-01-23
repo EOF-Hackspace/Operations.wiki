@@ -7,7 +7,7 @@ The "common" areas are:
 * The upstairs meeting room
 * The kitchen
 
-If you'd like to book one of these areas please contact the EOF management (either on the forum, by email, or on Hangouts).  Please, **do not** ask Makespace management directly.
+If you'd like to book one of these areas please contact the EOF management (either on the forum, by email, or by Discord chat).  Please, **do not** ask Makespace management directly.
 
 If you'd like to make ad-hoc use of one of these spaces, first check that nobody else has booked it.  If the space is free, then it should be fine for you to make use of it for a **short amount of time**.  And, of course, be sure to free up the space before people's bookings begin.
 
