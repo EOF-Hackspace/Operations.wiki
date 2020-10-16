@@ -15,3 +15,6 @@ If anything is unclear, please do not hesitate to contact us.  You can reach us 
 * [elections@eof.org.uk](mailto:elections@eof.org.uk) - This inbox will be monitored by Iulian and Yves
 * The #elections channel on Discord
   * You can join our server with [this link](https://join-chat.eof.org.uk).
+
+## Nomination Results
+The nominees can now be found [here](https://github.com/EOF-Hackspace/Operations/wiki/2020-Director-Election-Nominees).
